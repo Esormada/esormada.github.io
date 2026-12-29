@@ -23,14 +23,18 @@
   .entry p{margin:2px 0 0}
   ul{margin:4px 0 14px;padding-left:20px} li{margin-bottom:6px}
   .small{font-size:14px;color:#555;font-family:Helvetica,Arial,sans-serif;margin-top:40px}
-  .photo{float:right;width:190px;max-width:40%;margin:4px 0 14px 22px}
-  @media(max-width:600px){.photo{float:none;display:block;width:190px;max-width:60%;margin:0 0 16px}}
+  .head{display:flex;gap:22px;align-items:flex-start}
+  .headtext{flex:1;min-width:0}
+  .photo{flex:none;width:190px;margin-top:4px}
+  @media(max-width:600px){.head{flex-direction:column}.photo{width:190px}}
   @media(max-width:600px){body{font-size:16px}.page{padding-top:32px}}
 </style>
 </head>
 <body>
 <div class="page">
 
+<div class="head">
+<div class="headtext">
 <h1>Adam Rose, PhD</h1>
 <p class="sub">AI evaluation and data quality. Long Beach, California.</p>
 <p class="links">
@@ -40,9 +44,12 @@
   <a href="https://github.com/esormada">GitHub</a>
 </p>
 
-<img class="photo" src="website_picture.JPEG" alt="Adam Rose at home with his two dogs">
+
 
 <p>I lead AI evaluation and data quality projects at Crunchbase, where I design scoring rubrics, build evaluation datasets and workflows, coordinate human reviewers, and use the results to inform product decisions. I have a PhD in Applied Mathematics from UC Davis, where I developed and evaluated mathematical models of biological feedback-control systems. I'm particularly interested in applying this experience to evaluations of robotics and physical AI systems.</p>
+</div>
+<img class="photo" src="website_picture.JPEG" alt="Adam Rose at home with his two dogs">
+</div>
 
 <h2>Selected AI Evaluation Work</h2>
 
@@ -81,7 +88,7 @@
 <div class="entry">
   <h3>Evaluating mathematical reasoning</h3>
   <span class="where">Scale AI, 2024</span>
-  <p>As an AI Trainer in mathematics, I evaluated models' mathematical reasoning, identified logical and calculation errors in their responses, and developed problems with reference solutions aimed at where the models were weak.</p>
+  <p>As a Mathematician, I evaluated models' mathematical reasoning, identified logical and calculation errors in their responses, and developed problems with reference solutions aimed at where the models were weak.</p>
 </div>
 
 <h2>Other Projects</h2>
@@ -101,7 +108,7 @@
 <h2>Experience</h2>
 <ul>
   <li><b>Data and AI Specialist</b>, Crunchbase — Jan 2025–present</li>
-  <li><b>AI Trainer, Mathematics</b>, Scale AI — Jun–Dec 2024</li>
+  <li><b>Mathematician</b>, Scale AI — Jun–Dec 2024</li>
   <li><b>Doctoral Researcher</b>, University of California, Davis — Sep 2018–Jun 2024</li>
 </ul>
 
