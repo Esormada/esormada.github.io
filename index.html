@@ -3,32 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adam Rose, PhD</title>
+<title>Adam Rose, PhD | AI Evaluation &amp; Data Quality</title>
 <meta name="description" content="Adam Rose, PhD — I lead AI evaluation and data quality projects at Crunchbase. PhD in Applied Mathematics from UC Davis.">
+<meta property="og:title" content="Adam Rose, PhD | AI Evaluation & Data Quality">
+<meta property="og:description" content="I lead AI evaluation and data quality projects at Crunchbase — scoring rubrics, evaluation datasets and workflows, human reviewer coordination, and results that inform product decisions. PhD in Applied Mathematics, UC Davis.">
+<meta property="og:type" content="website">
 <style>
   body{font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.6;color:#1a1a1a;margin:0;background:#fff}
   .page{max-width:680px;margin:0 auto;padding:48px 20px 64px}
   h1{font-size:32px;font-weight:normal;margin:0 0 4px}
   .sub{color:#444;margin:0 0 6px}
   .links{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin-bottom:28px}
-  a{color:#0645ad;text-decoration:none} a:hover{text-decoration:underline}
+  a{color:#174B7A;text-decoration:underline}
   h2{font-size:20px;font-weight:normal;border-bottom:1px solid #ccc;padding-bottom:4px;margin:36px 0 14px}
+  h3{font-size:17px;margin:0}
   p{margin:0 0 14px}
   .entry{margin-bottom:22px}
-  .entry .title{font-weight:bold}
   .entry .where{color:#444;font-style:italic}
   .entry p{margin:2px 0 0}
   ul{margin:4px 0 14px;padding-left:20px} li{margin-bottom:6px}
   .small{font-size:14px;color:#555;font-family:Helvetica,Arial,sans-serif;margin-top:40px}
-  .photo{float:right;width:330px;max-width:52%;margin:4px 0 14px 22px}
-  @media(max-width:600px){.photo{float:none;display:block;width:100%;max-width:340px;margin:0 auto 16px}}
+  .photo{float:right;width:190px;max-width:40%;margin:4px 0 14px 22px}
+  @media(max-width:600px){.photo{float:none;display:block;width:190px;max-width:60%;margin:0 0 16px}}
   @media(max-width:600px){body{font-size:16px}.page{padding-top:32px}}
 </style>
 </head>
 <body>
 <div class="page">
 
-<img class="photo" src="website_picture.JPEG" alt="Adam Rose at home with his two dogs">
 <h1>Adam Rose, PhD</h1>
 <p class="sub">AI evaluation and data quality. Long Beach, California.</p>
 <p class="links">
@@ -38,59 +40,68 @@
   <a href="https://github.com/esormada">GitHub</a>
 </p>
 
-<p>I lead AI evaluation and data quality projects at Crunchbase, where I design scoring rubrics, build evaluation datasets and workflows, coordinate human reviewers, and use the results to inform product decisions. I have a PhD in Applied Mathematics from UC Davis, where I developed and evaluated mathematical models of biological feedback-control systems.</p>
+<img class="photo" src="website_picture.JPEG" alt="Adam Rose at home with his two dogs">
 
-<h2>Research &amp; Projects</h2>
+<p>I lead AI evaluation and data quality projects at Crunchbase, where I design scoring rubrics, build evaluation datasets and workflows, coordinate human reviewers, and use the results to inform product decisions. I have a PhD in Applied Mathematics from UC Davis, where I developed and evaluated mathematical models of biological feedback-control systems. I'm particularly interested in applying this experience to evaluations of robotics and physical AI systems.</p>
+
+<h2>Selected AI Evaluation Work</h2>
 
 <div class="entry">
-  <span class="title">Primary industry evaluation</span><br>
+  <h3>Evaluation workflow</h3>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>I built Crunchbase's standard Python and SQL evaluation workflow, used across 20+ projects, shortening evaluation timelines by about two weeks. It validates structured LLM outputs and flags malformed responses, missing candidates, and duplicate ranks before human review. The same work involved selecting labeling vendors, coordinating 3–5 internal reviewers and vendor teams of 25–100, and piloting annotation instructions before full review.</p>
+</div>
+
+<div class="entry">
+  <h3>Evaluating LLM judges</h3>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>I measured LLM-judge precision against human reviewer and auditor labels, and compared models and prompts on the same samples. The judges favored outdated classifications, especially without access to web search. I adjusted prompts and tools and repeated the evaluation.</p>
+</div>
+
+<div class="entry">
+  <h3>Doctoral research: Modeling and evaluating feedback-control systems</h3>
+  <span class="where">UC Davis, 2018–2024</span>
+  <p>I developed mathematical models of cardiac neural circuits and validated them against experimental recordings. I reduced a detailed neural network to a two-variable firing-rate model, used it to identify conditions that produce two stable activity states, and tested those predictions in the original network model.</p>
+  <p>I also designed simulation experiments comparing how different control architectures respond to disturbances. In one preliminary experiment, a simulated 5% loss of blood volume produced a roughly 10% increase in heart rate in the hierarchical models, compared with 2.5% in the classical model.</p>
+  <p><a href="https://escholarship.org/uc/item/9fb8p8pg">Dissertation</a> · <a href="https://doi.org/10.1113/JP284391">Coauthored digital twin publication</a></p>
+</div>
+
+<div class="entry">
+  <h3>Primary industry evaluation</h3>
   <span class="where">Crunchbase, 2025–present</span>
   <p>I led the Data Management workstream for evaluating Crunchbase's primary industry classifications. I designed the rubric, built an LLM workflow to rank candidate industries, and calibrated outsourced reviewers in a pilot, delivering the human-reviewed reference dataset a week early. I then assessed the production classifications and recommended launching the feature, flagging the coverage gaps — leadership accepted the recommendation.</p>
 </div>
 
 <div class="entry">
-  <span class="title">Evaluating LLM judges</span><br>
+  <h3>Competitor rankings and explanation quality</h3>
   <span class="where">Crunchbase, 2025–present</span>
-  <p>I measured LLM-judge precision against human reviewer and auditor labels, and compared models and prompts on the same samples. The judge had a systematic preference for historically relevant industry classifications, especially without web search. We changed the prompts and the tools available to it, and re-ran the cases.</p>
+  <p>I delivered curated competitor rankings and labels for 500 high-priority company profiles, with separate workflows to generate candidates and to assess them before reviewers made the final selections. In related work, I found that wrong records and stale source data in the review dataset were making correct explanations look wrong; I traced the bad records, verified the corrected data, and only then judged explanation quality.</p>
 </div>
 
 <div class="entry">
-  <span class="title">Evaluation workflow</span><br>
-  <span class="where">Crunchbase, 2025–present</span>
-  <p>I built the Python and SQL workflow that became the department standard, used on more than 20 projects. It called LLM APIs, validated structured outputs, and flagged malformed responses, missing candidates, and duplicate ranks before human review, which shortened evaluations by about two weeks. The same work involved selecting labeling vendors, coordinating 3–5 internal reviewers and vendor teams of 25–100, and piloting annotation instructions before full review.</p>
+  <h3>Evaluating mathematical reasoning</h3>
+  <span class="where">Scale AI, 2024</span>
+  <p>As an AI Trainer in mathematics, I evaluated models' mathematical reasoning, identified logical and calculation errors in their responses, and developed problems with reference solutions aimed at where the models were weak.</p>
 </div>
 
-<div class="entry">
-  <span class="title">Competitor rankings and explanation quality</span><br>
-  <span class="where">Crunchbase, 2025–present</span>
-  <p>I delivered curated competitor rankings and labels for 500 high-priority company profiles, with separate workflows to generate candidates and to assess them before reviewers made the final selections. In related work I repaired the review dataset itself — wrong records and stale sources were making correct explanations look wrong — before judging explanation quality.</p>
-</div>
+<h2>Other Projects</h2>
 
 <div class="entry">
-  <span class="title">Resource reporting application</span><br>
+  <h3>Resource reporting application</h3>
   <span class="where">Crunchbase, 2025</span>
-  <p>As sole developer, I built a Streamlit application that linked outsourced hours to estimated costs and reduced quarterly reporting from four days of manual work to 30 minutes. I simplified the interface for nontechnical users based on director and manager feedback, and leadership used the reports in planning.</p>
+  <p>As sole developer, I built a Streamlit application that linked outsourced hours to estimated costs and reduced quarterly reporting from four days of manual work to 30 minutes; leadership used the reports in planning.</p>
 </div>
 
 <div class="entry">
-  <span class="title">Doctoral research: Modeling and evaluating feedback-control systems</span><br>
-  <span class="where">UC Davis, 2018–2024</span>
-  <p>I developed mathematical models of cardiac neural circuits and validated them against experimental recordings. I reduced a detailed neural network to a two-variable firing-rate model, used it to identify conditions that produce two stable activity states, and tested those predictions in the original network model.</p>
-  <p>I also designed simulation experiments comparing how different control architectures respond to disturbances. In one preliminary experiment, a simulated 5% loss of blood volume produced a roughly 10% increase in heart rate in the hierarchical models, compared with 2.5% in the classical model.</p>
-  <p>That work was designing experiments, evaluating system responses, investigating failure modes, and validating across model representations.</p>
-  <p><a href="https://escholarship.org/uc/item/9fb8p8pg">Dissertation</a> · <a href="https://doi.org/10.1113/JP284391">Coauthored digital twin publication</a></p>
-</div>
-
-<div class="entry">
-  <span class="title">Neuronal activity dataset</span><br>
-  <span class="where">UC Davis — a separate project from the dissertation modeling above</span>
+  <h3>Neuronal activity dataset</h3>
+  <span class="where">UC Davis</span>
   <p>I built a dataset of more than 100,000 observations of neuronal activity using database queries and web scraping, then cleaned it and applied regression, classification, and clustering.</p>
 </div>
 
 <h2>Experience</h2>
 <ul>
   <li><b>Data and AI Specialist</b>, Crunchbase — Jan 2025–present</li>
-  <li><b>AI Trainer, Mathematics</b>, Scale AI — Jun–Dec 2024. Ranked model responses for RLHF, documented logical gaps and calculation errors, and wrote problems aimed at where the models were weak, with worked solutions.</li>
+  <li><b>AI Trainer, Mathematics</b>, Scale AI — Jun–Dec 2024</li>
   <li><b>Doctoral Researcher</b>, University of California, Davis — Sep 2018–Jun 2024</li>
 </ul>
 
