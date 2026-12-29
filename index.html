@@ -3,103 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adam Rose — AI Evaluation & Data Quality</title>
-<meta name="description" content="Adam Rose designs AI evaluations: golden datasets, rubrics, reviewer calibration, and LLM-judge measurement. Crunchbase, Scale AI. PhD Applied Mathematics, UC Davis.">
+<title>Adam Rose, PhD</title>
+<meta name="description" content="Adam Rose, PhD — AI evaluation and data quality at Crunchbase; doctoral research in applied mathematics at UC Davis.">
 <style>
-  :root{--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--bg:#ffffff;--soft:#f8fafc;--accent:#0f766e;--accent2:#134e4a}
-  *{box-sizing:border-box} html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
-  .nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-  .navin{max-width:1020px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
-  .brand{font-weight:800;letter-spacing:-.02em} .nav nav a{color:var(--muted);margin-left:18px;font-size:14px}
-  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
-  .hero{padding:64px 0 36px}
-  .eyebrow{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-  h1{font-size:52px;line-height:1.02;letter-spacing:-.03em;margin:10px 0 12px}
-  .lede{font-size:20px;color:var(--muted);max-width:640px;margin:0 0 24px}
-  .cta{display:flex;gap:10px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:11px 18px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line)}
-  .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)} .btn.primary:hover{background:var(--accent2);text-decoration:none}
-  .btn:hover{text-decoration:none;border-color:var(--accent)}
-  .meta{margin-top:16px;color:var(--muted);font-size:14px}
-  .proof{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 8px}
-  .stat{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px}
-  .stat b{display:block;font-size:22px;letter-spacing:-.02em} .stat span{color:var(--muted);font-size:13px}
-  section{padding:36px 0;border-top:1px solid var(--line)}
-  h2{font-size:24px;letter-spacing:-.02em;margin:0 0 16px}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .card{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
-  .card h3{margin:0 0 6px;font-size:17px} .card p{margin:0;color:var(--muted);font-size:15px}
-  .work .card p{color:var(--ink)} .work .outcome{color:var(--accent);font-weight:700;font-size:14px;margin-top:10px}
-  .tags{margin-top:12px} .tag{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:12px;color:var(--muted);margin:0 6px 6px 0}
-  .row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)} .row:last-child{border-bottom:0}
-  .row b{white-space:nowrap} .row span{color:var(--muted);text-align:right}
-  .chips span{display:inline-block;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 11px;margin:0 6px 8px 0;font-size:14px}
-  .forward{background:var(--ink);color:#fff;border-radius:18px;padding:24px} .forward p{color:#cbd5e1;margin:6px 0 0} .forward a{color:#5eead4}
-  footer{padding:28px 0 44px;color:var(--muted);font-size:13px}
-  @media(max-width:760px){h1{font-size:38px}.proof,.grid3,.grid2{grid-template-columns:1fr}.nav nav{display:none}.row{flex-direction:column;gap:2px}.row span{text-align:left}}
+  body{font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.6;color:#1a1a1a;margin:0;background:#fff}
+  .page{max-width:680px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:32px;font-weight:normal;margin:0 0 4px}
+  .sub{color:#444;margin:0 0 6px}
+  .links{font-family:Helvetica,Arial,sans-serif;font-size:14px;margin-bottom:28px}
+  a{color:#0645ad;text-decoration:none} a:hover{text-decoration:underline}
+  h2{font-size:20px;font-weight:normal;border-bottom:1px solid #ccc;padding-bottom:4px;margin:36px 0 14px}
+  p{margin:0 0 14px}
+  .entry{margin-bottom:22px}
+  .entry .title{font-weight:bold}
+  .entry .where{color:#444;font-style:italic}
+  .entry p{margin:2px 0 0}
+  ul{margin:4px 0 14px;padding-left:20px} li{margin-bottom:6px}
+  .small{font-size:14px;color:#555;font-family:Helvetica,Arial,sans-serif;margin-top:40px}
+  @media(max-width:600px){body{font-size:16px}.page{padding-top:32px}}
 </style>
 </head>
 <body>
-<header class="nav"><div class="navin"><div class="brand">Adam Rose</div><nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<div class="page">
 
-<main class="wrap">
-  <div class="hero">
-    <div class="eyebrow">AI Evaluation · Data Quality</div>
-    <h1>I measure where AI<br>gets it wrong.</h1>
-    <p class="lede">Golden datasets, rubrics, and reviewer calibration — and LLM judges checked against human labels.</p>
-    <div class="cta">
-      <a class="btn primary" href="AdamRose_Resume.pdf">Download Résumé</a>
-      <a class="btn" href="https://www.linkedin.com/in/adam-rose-ph-d-4918a4236/">LinkedIn</a>
-      <a class="btn" href="mailto:adammrose@me.com">Email</a>
-      <a class="btn" href="https://github.com/esormada">GitHub</a>
-    </div>
-    <p class="meta">Long Beach, CA · PhD, Applied Mathematics, UC Davis · Open to AI evaluation &amp; data quality roles, including robotics / embodied AI</p>
-    <div class="proof">
-      <div class="stat"><b>20+</b><span>projects used my eval workflow</span></div>
-      <div class="stat"><b>90%</b><span>reviewer–auditor agreement bar</span></div>
-      <div class="stat"><b>−2 weeks</b><span>evaluation timelines cut</span></div>
-      <div class="stat"><b>~98%</b><span>accuracy, classification app I built</span></div>
-    </div>
-  </div>
+<h1>Adam Rose, PhD</h1>
+<p class="sub">AI evaluation and data quality. Long Beach, California.</p>
+<p class="links">
+  <a href="mailto:adammrose@me.com">adammrose@me.com</a> &nbsp;·&nbsp;
+  <a href="AdamRose_Resume.pdf">Résumé (PDF)</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/adam-rose-ph-d-4918a4236/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/esormada">GitHub</a>
+</p>
 
-  <section>
-    <h2>What I do</h2>
-    <div class="grid3">
-      <div class="card"><h3>Evaluation design</h3><p>Reference datasets, sampling, rubrics. Separate “wrong answer” from “no answer fits.”</p></div>
-      <div class="card"><h3>LLM-judge calibration</h3><p>Judge precision vs. human labels. Model / prompt comparisons. Bias and failure patterns.</p></div>
-      <div class="card"><h3>Dataset &amp; vendor quality</h3><p>Vendor selection, pilot instructions, reviewer calibration, adjudication.</p></div>
-    </div>
-  </section>
+<p>I am a Data and AI Specialist at Crunchbase, where I evaluate AI-generated company data — industry classifications and competitor rankings — and decide whether it is good enough to use. Before that I evaluated model reasoning at Scale AI, and I did my PhD in applied mathematics at UC Davis, modelling cardiac neural activity and testing the model against experimental recordings.</p>
 
-  <section id="work" class="work">
-    <h2>Selected work</h2>
-    <div class="grid2">
-      <div class="card"><h3>Classification evaluation — Crunchbase</h3><p>Industry, competitor, and microindustry evaluation. Golden datasets, rubrics, calibrated human review.</p><div class="outcome">Drove prompt and taxonomy fixes, not just scores.</div><div class="tags"><span class="tag">Golden datasets</span><span class="tag">Rubrics</span><span class="tag">Adjudication</span></div></div>
-      <div class="card"><h3>Calibrating LLM judges</h3><p>Judges measured against human reviewer / auditor labels, on identical samples. Found systematic bias toward historically relevant labels.</p><div class="outcome">Prompts and tools changed, cases re-run.</div><div class="tags"><span class="tag">LLM-as-judge</span><span class="tag">Error analysis</span></div></div>
-      <div class="card"><h3>Department-standard eval workflow</h3><p>Python / Snowflake / Streamlit workflow. Flags malformed outputs, missing candidates, duplicate ranks.</p><div class="outcome">Standard across 20+ projects. Timelines cut by two weeks.</div><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Streamlit</span></div></div>
-      <div class="card"><h3>Resource classification tool</h3><p>Sole developer. Rules + LLM app with manual override.</p><div class="outcome">~98% accuracy. Analysis targeted $3M → $2.7M / year.</div><div class="tags"><span class="tag">End-to-end build</span><span class="tag">Classification</span></div></div>
-    </div>
-  </section>
+<h2>Research &amp; Projects</h2>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="row"><b>Crunchbase — Data &amp; AI Specialist</b><span>2025–2026 · Classification evaluation, LLM workflows</span></div>
-    <div class="row"><b>Scale AI — Mathematician</b><span>2024 · Model reasoning evaluation, RLHF</span></div>
-    <div class="row"><b>UC Davis — PhD, Applied Mathematics</b><span>2024 · Modelling, large-scale data analysis</span></div>
-  </section>
+<div class="entry">
+  <span class="title">Primary industry evaluation</span><br>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>Question: were the model's industry assignments for companies accurate enough to launch as a product feature? Method: a human-reviewed golden dataset covering 1,050 organizations and about 17,000 candidate industry records, an annotation decision tree for reviewers, and audits of 15% of the labels. Reviewer–auditor agreement had a 90% intervention threshold — when it fell below that, we stopped and clarified the criteria with team leads. Result: I recommended launching, with the coverage gaps flagged, and leadership accepted that recommendation.</p>
+</div>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <p class="chips"><span>LLM evaluation</span><span>Rubric design</span><span>Reviewer calibration</span><span>Error analysis</span><span>Python</span><span>pandas</span><span>SQL / Snowflake</span><span>Streamlit</span><span>Prompt design</span></p>
-  </section>
+<div class="entry">
+  <span class="title">Evaluating LLM judges</span><br>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>Question: could an LLM judge be trusted in place of human reviewers? Method: measured the judge's precision against human reviewer and auditor labels, and compared models and prompts on the same samples. Result: the judge showed a systematic preference for historically relevant industry classifications, especially without web search. We changed the prompts and the tools available to it and re-ran the cases.</p>
+</div>
 
-  <section id="contact" style="border-top:0;padding-top:8px">
-    <div class="forward"><strong>Forwarding me to a recruiter?</strong><p>One line: “AI evaluation specialist from Crunchbase — golden datasets, LLM-judge calibration, PhD in applied math.” &nbsp;<a href="mailto:adammrose@me.com">adammrose@me.com</a></p></div>
-  </section>
-  <footer>Adam Rose · Long Beach, CA · <a href="mailto:adammrose@me.com">adammrose@me.com</a></footer>
-</main>
+<div class="entry">
+  <span class="title">Evaluation workflow</span><br>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>Question: why did each evaluation need a data science or engineering handoff? Method: a Python and SQL workflow that called LLM APIs, validated the structured outputs, and flagged malformed responses, missing candidates, and duplicate ranks before human review. Result: it became the department's standard workflow, used on more than 20 projects, and shortened evaluations by about two weeks.</p>
+</div>
+
+<div class="entry">
+  <span class="title">Competitor rankings and explanation quality</span><br>
+  <span class="where">Crunchbase, 2025–present</span>
+  <p>Question: when a competitor ranking or its explanation was wrong, was that missing source data or a model error? Method: quarterly evaluations of rankings and classifications, with the review dataset itself checked first — in the Prediction Context work, wrong records and stale sources were making correct explanations look wrong. Result: an error taxonomy that separated data problems from model problems, so the two could be fixed separately.</p>
+</div>
+
+<div class="entry">
+  <span class="title">A classification tool</span><br>
+  <span class="where">Crunchbase, 2025</span>
+  <p>I built a Streamlit classification app on my own — rules plus an LLM, with a manual override — which reached about 98% accuracy on its task and was used in a resourcing analysis.</p>
+</div>
+
+<div class="entry">
+  <span class="title">Doctoral research: modelling cardiac neural activity</span><br>
+  <span class="where">UC Davis, 2018–2024</span>
+  <p>Question: could a mathematical model reproduce the firing patterns seen in experimental recordings of cardiac neurons? Method: developed the model, built a dataset of more than 100,000 observations of neuronal activity, and compared predictions with recordings. Result: the model reproduced three characteristic firing patterns, and overrepresented neurons whose firing was concentrated at one phase of the heartbeat — a specific, checkable failure. Published as a co-author: <a href="https://doi.org/10.1113/JP284391"><i>A multiscale predictive digital twin for neurocardiac modulation</i></a>, <i>Journal of Physiology</i>.</p>
+</div>
+
+<h2>Experience</h2>
+<ul>
+  <li><b>Data and AI Specialist</b>, Crunchbase — Jan 2025–present</li>
+  <li><b>AI Trainer, Mathematics</b>, Scale AI — Jun–Dec 2024. Ranked model responses for RLHF, documented logical gaps and calculation errors, and wrote problems aimed at where the models were weak, with worked solutions.</li>
+  <li><b>Doctoral Researcher</b>, University of California, Davis — Sep 2018–Jun 2024</li>
+</ul>
+
+<h2>Education</h2>
+<ul>
+  <li>PhD, Applied Mathematics, UC Davis, 2024</li>
+  <li>MS, Applied Mathematics, UC Davis, 2018</li>
+  <li>BS, Mathematics, UC Santa Barbara, 2015</li>
+</ul>
+
+<p>Tools I use in this work: Python, SQL (Snowflake), pandas, Streamlit; LLM evaluation, rubric design, reviewer calibration, and sampling for a target confidence and margin of error.</p>
+
+<p class="small">Last updated December 2026.</p>
+
+</div>
 </body>
 </html>
